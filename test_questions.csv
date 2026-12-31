@@ -1,0 +1,57 @@
+question,expected_id,split,data_type
+how to reserve an air ticket,1,validation,MADE-UP
+which payment options do you have,2,validation,MADE-UP
+can I move my flight to another day,3,validation,MADE-UP
+are vaccinations needed for umrah,9,validation,MADE-UP
+schengen visa price,15,validation,MADE-UP
+how many days until I get my refund,24,validation,MADE-UP
+what is your phone number,28,validation,MADE-UP
+documents for visit visa,20,validation,MADE-UP
+what is the weather in Dubai,0,validation,MADE-UP
+how much baggage can I carry,0,validation,MADE-UP
+who won the cricket match,0,validation,MADE-UP
+do you sell train tickets,0,validation,MADE-UP
+what is the Japan visa fee,0,validation,MADE-UP
+tell me a joke,0,validation,MADE-UP
+how do I purchase a flight ticket,1,test,MADE-UP
+can I pay by card,2,test,MADE-UP
+I need to change my travel date,3,test,MADE-UP
+do you take any service fee,4,test,MADE-UP
+my booking is pending,5,test,MADE-UP
+are domestic flights available online,6,test,MADE-UP
+which umrah packages are there,7,test,MADE-UP
+how to get umrah permit,8,test,MADE-UP
+is polio vaccine required for umrah,9,test,MADE-UP
+UK visa cost,16,test,MADE-UP
+how much is the US visa,18,test,MADE-UP
+is insurance required for visa,19,test,MADE-UP
+how can I apply for a refund,23,test,MADE-UP
+how long until refund arrives,24,test,MADE-UP
+cancellation charges,25,test,MADE-UP
+where is your office,29,test,MADE-UP
+what is the price of bitcoin,0,test,MADE-UP
+can I bring my pet on the plane,0,test,MADE-UP
+what is the Canada visa fee,0,test,MADE-UP
+book me a taxi,0,test,MADE-UP
+what is the exchange rate today,0,test,MADE-UP
+how do I learn Python,0,test,MADE-UP
+what is the price of a 14 day umrah package,0,test,MADE-UP
+do you offer student discounts,0,test,MADE-UP
+how can I buy a ticket,1,fresh_test,MADE-UP
+what payment methods are there,2,fresh_test,MADE-UP
+how can I change my flight,3,fresh_test,MADE-UP
+are there hidden charges on tickets,4,fresh_test,MADE-UP
+do I need a meningitis vaccine for umrah,9,fresh_test,MADE-UP
+is my umrah visa guaranteed,10,fresh_test,MADE-UP
+Schengen processing time,15,fresh_test,MADE-UP
+refund processing time,24,fresh_test,MADE-UP
+penalty for cancelling a ticket,25,fresh_test,MADE-UP
+office address,29,fresh_test,MADE-UP
+what is the Thailand visa fee,0,fresh_test,MADE-UP
+can I carry a laptop on the plane,0,fresh_test,MADE-UP
+do you rent cars,0,fresh_test,MADE-UP
+what is the cheapest fare to London,0,fresh_test,MADE-UP
+how much does a 21 day umrah cost,0,fresh_test,MADE-UP
+who is the CEO of Travel.pk,0,fresh_test,MADE-UP
+do you offer jobs for students,0,fresh_test,MADE-UP
+what time is my flight tomorrow,0,fresh_test,MADE-UP
